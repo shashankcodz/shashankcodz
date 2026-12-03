@@ -1,6 +1,6 @@
 🚀 About Me
 
-I'm a final-year BCA student at CMR University, India, who got hooked on infrastructure the moment I realized how much is happening underneath a running application. I enjoy breaking things on purpose, figuring out exactly why they broke, and fixing the root cause instead of the symptom.
+I'm a  BCA Graduate form CMR University, India, who got hooked on infrastructure the moment I realized how much is happening underneath a running application. I enjoy breaking things on purpose, figuring out exactly why they broke, and fixing the root cause instead of the symptom.
 
 🔭 Currently deepening my skills in Kubernetes, Terraform, and observability tooling
 🌱 Learning: Advanced AWS services and Site Reliability Engineering practices
